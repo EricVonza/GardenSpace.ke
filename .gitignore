@@ -1,0 +1,16 @@
+# Ignore WordPress core
+/wp-admin/
+/wp-includes/
+
+# Ignore uploads
+/wp-content/uploads/
+
+# Ignore config
+wp-config.php
+
+# Ignore OS/system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
